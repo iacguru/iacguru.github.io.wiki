@@ -1,7 +1,7 @@
 1. <a href="#iacmodules">IaC Modules</a>
 1. <a href="#iactemplategenerator">IaC Template Generator</a>
-1. <a href="#iacframework">IaC Framework</a>
-1. <a href="#kubernetes">Kubernetes </a>
+1. <a href="#iacframework">IaC Automate</a>
+1. <a href="#kubernetes">IaC Kubernetes </a>
 
 
 <a name="iacmodules" />
@@ -23,3 +23,7 @@ Learn more about [[IaC Generator]].
 ## IaC Automate
 
 Learn more about [[IaC Automate]].
+
+## IaC Kubernetes
+
+Learn more about [[IaC Kubernetes]].
