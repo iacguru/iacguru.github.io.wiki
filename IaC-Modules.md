@@ -4,8 +4,8 @@
 
 ### Terraform Modules
 
-[Azure Terraform Modules](https://github.com/iacguru/iacguru.github.io/tree/main/IaC%20Modules/Terraform/Azure)
+[Azure Terraform Modules](https://github.com/iacguru/iacguru.github.io/tree/main/iacModules/terraform/Azure)
 
-[AWS Terraform Modules](https://github.com/iacguru/iacguru.github.io/tree/main/IaC%20Modules/Terraform/AWS)
+[AWS Terraform Modules](https://github.com/iacguru/iacguru.github.io/tree/main/iacModules/terraform/AWS)
 
-[GCP Terraform Modules](https://github.com/iacguru/iacguru.github.io/tree/main/IaC%20Modules/Terraform/GCP)
+[GCP Terraform Modules](https://github.com/iacguru/iacguru.github.io/tree/main/iacModules/terraform/GCP)
