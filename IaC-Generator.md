@@ -6,7 +6,7 @@
 
 [Terraform Generator](https://github.com/iacguru/iacguru.github.io/tree/main/iacTemplateGenerator)
 
-Generate terraform templates/stack for given terraform modules.
+For provided terraform modules, generate terraform templates/stack.
 
 ## Usages
 **Flags**
