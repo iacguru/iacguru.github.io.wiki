@@ -1,6 +1,6 @@
 <a name="iactemplategenerator" />
 
-## IaC Template Generator
+## IaC Generator
 
 ### Terraform Generator
 
